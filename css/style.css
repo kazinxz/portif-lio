@@ -11,7 +11,7 @@ body {
 }
 img {
     width: 8%;
-    border-radius: 75px;
+    border-radius: 500px;
     border: 3px solid rgba(0, 0, 0, 0.774);
 }
 .img1{
@@ -20,11 +20,9 @@ img {
     align-items: center;
     margin-top: 125px;
 }
-.capivara-clara {
-  content: url('/img/capivara\ clara.jpg');
-}
-.botao.dark .capivara-clara {
-  content: url('/img/capivara\ escuro.jpeg');  
+.dark .foto-clara {
+  content: url('../img/foto-escura.jpg');  
+  border-radius: 500px;
 }
 .lista1{
     display: flex;
